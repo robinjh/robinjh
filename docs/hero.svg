@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-label="robinjh home lab research">
+<rect width="1040" height="300" rx="24" fill="#0b1626"/><path d="M 710 0 L 1040 0 L 1040 300 L 850 300 Z" fill="#14283a"/>
+<g stroke="#39c6bc" stroke-opacity=".20" fill="none"><path d="M 745 32 L 928 32 L 992 97 L 992 269"/><path d="M 722 76 L 888 76 L 950 138 L 950 269"/><path d="M 770 246 L 841 176 L 900 176 L 981 96"/><circle cx="745" cy="32" r="4" fill="#39c6bc"/><circle cx="950" cy="269" r="4" fill="#39c6bc"/></g>
+<rect x="44" y="43" width="8" height="212" rx="4" fill="#2dd4bf"/>
+<text x="72" y="63" font-family="monospace" font-size="16" letter-spacing="2.5" fill="#2dd4bf">ROBINJH  /  INDEPENDENT HOMELAB</text>
+<text x="72" y="132" font-family="system-ui,Segoe UI,sans-serif" font-size="52" font-weight="700" fill="#f1f5f9">Build. Measure. Verify.</text>
+<text x="74" y="179" font-family="system-ui,Segoe UI,sans-serif" font-size="24" fill="#b6c9db">Local AI systems · GPU performance · applied ML</text>
+<text x="76" y="230" font-family="monospace" font-size="16" fill="#fbbf24">13 PROJECTS  /  PUBLIC EXPERIMENTS  /  DEC 2026</text>
+</svg>
