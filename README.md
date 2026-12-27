@@ -17,7 +17,7 @@ Personal educational experiments in local AI, GPU systems, scheduling, retrieval
 
 | Repository | Focus |
 |---|---|
-| [Virtual Wafer Scheduler](https://github.com/robinjh/wafer-scheduler) | Discrete-event lot dispatch simulator; FCFS, SPT and EDD on a fictional flow shop. |
+| [Virtual Wafer Scheduler](https://github.com/robinjh/wafer-scheduler) | Discrete-time lot dispatch simulator; FCFS, SPT and EDD on a fictional flow shop. |
 | [Dual-GPU LLM Scheduler](https://github.com/robinjh/dual-gpu-scheduler) | Heterogeneous GPU scheduling and fail-safe dispatch; workload simulation, measured short runs, retry isolation. |
 | [Local LLM Router](https://github.com/robinjh/local-llm-router) | Measured-trace routing and syntax-gated escalation; no live-switching claim. |
 | [Agent Reliability Lab](https://github.com/robinjh/agent-reliability-lab) | Deterministic mock fault injection, authorization checks, and ambiguous-state handling. |
